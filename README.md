@@ -9,8 +9,8 @@ personne.
 
 ## Fonctionnalités prévues
 
--   [ ] Afficher la liste des membres de l'équipe
--   [ ] Indiquer qui est disponible ou en congé
+-   [ x] Afficher la liste des membres de l'équipe
+-   [x ] Indiquer qui est disponible ou en congé
 -   [ ] Rechercher un membre par prénom
 -   [ ] Filtrer par poste
 
