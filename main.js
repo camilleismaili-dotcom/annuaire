@@ -12,6 +12,9 @@ function afficherEquipe(liste) {
         carte.textContent = prenom + " · " + poste;
         const ligneCompetences = document.createElement("p");
         ligneCompetences.textContent = `Compétences : ${competences.join(", ")}`;
+        const ligneStatut = document.createElement("p");
+        ligneStatut.textContent = disponible ? "🟢 Disponible" : "🔴 En congé";
+        carte.append(ligneStatut);
         carte.append(ligneCompetences);
         zoneEquipe.append(carte);
     });
