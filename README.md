@@ -12,7 +12,7 @@ personne.
 -   [ x] Afficher la liste des membres de l'équipe
 -   [x ] Indiquer qui est disponible ou en congé
 -   [ x] Rechercher un membre par prénom
--   [ ] Filtrer par poste
+-   [ x] Filtrer par poste
 
 ## Technologies
 
