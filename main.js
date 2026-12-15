@@ -22,4 +22,15 @@ function afficherEquipe(liste) {
         zoneEquipe.append(carte);
     });
 }
+
+const champRecherche = document.querySelector("#recherche");
+
+champRecherche.addEventListener("input", function (){
+   const texte = champRecherche.value.toLowerCase();
+    const resultats = equipe.filter((membre) => membre.prenom.toLowerCase().includes(texte));
+    afficherEquipe(resultats);
+    
+    
+});
 afficherEquipe(equipe);
+
