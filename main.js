@@ -14,6 +14,9 @@ function afficherEquipe(liste) {
         ligneCompetences.textContent = `Compétences : ${competences.join(", ")}`;
         const ligneStatut = document.createElement("p");
         ligneStatut.textContent = disponible ? "🟢 Disponible" : "🔴 En congé";
+        const badge = document.createElement("p");
+        badge.textContent = "⭐ Référent";
+        referent && carte.append(badge);
         carte.append(ligneStatut);
         carte.append(ligneCompetences);
         zoneEquipe.append(carte);
