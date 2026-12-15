@@ -25,12 +25,22 @@ function afficherEquipe(liste) {
 
 const champRecherche = document.querySelector("#recherche");
 
-champRecherche.addEventListener("input", function (){
-   const texte = champRecherche.value.toLowerCase();
+champRecherche.addEventListener("input", function () {
+    const texte = champRecherche.value.toLowerCase();
     const resultats = equipe.filter((membre) => membre.prenom.toLowerCase().includes(texte));
     afficherEquipe(resultats);
-    
-    
 });
-afficherEquipe(equipe);
+const filtrePoste = document.querySelector("#filtre-poste");
+filtrePoste.addEventListener("change", function () {
+    champRecherche.value = "";
 
+    const poste = filtrePoste.value;
+    if (poste === "") {
+        afficherEquipe(equipe);
+    } else {
+        const resultats = equipe.filter((membre) => membre.poste === poste);
+        afficherEquipe(resultats);
+    }
+});
+
+afficherEquipe(equipe);
